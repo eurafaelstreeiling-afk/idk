@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Amazon Music Order Player",
+  "version": "1.0",
+  "description": "Força Amazon Music a tocar álbuns em ordem (plano gratuito)",
+  
+  "content_scripts": [
+    {
+      "matches": ["*://music.amazon.com/*", "*://music.amazon.*/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "permissions": [
+    "activeTab",
+    "*://music.amazon.com/*",
+    "*://music.amazon.*/*"
+  ]
+}
